@@ -169,4 +169,6 @@ MirrorBrainStripPrefix /updates
 ```
 
 When querying the database and redirecting we would need to prepend the prefix again.
+
+
 [1]: https://powa.readthedocs.io/en/latest/components/hypopg.html#hypopg-doc
