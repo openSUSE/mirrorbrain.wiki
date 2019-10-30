@@ -159,4 +159,14 @@ Even if we wanted to switch to their model we will probably have to still suppor
 
 As a potential mirrorpinky replacement. something we never finished or deployed. It would give our mirror admins self management capabilities.
 
+### Serve subtrees on a vhost
+
+Normally mirrorbrain requires a matching direct layout underneath the base dir of a mirror. Rudi asked for support of serving a subtree of main mirror on a different vhost. One way might be able to do this:
+
+```
+ServerName updatesonly
+MirrorBrainStripPrefix /updates
+```
+
+When querying the database and redirecting we would need to prepend the prefix again.
 [1]: https://powa.readthedocs.io/en/latest/components/hypopg.html#hypopg-doc
