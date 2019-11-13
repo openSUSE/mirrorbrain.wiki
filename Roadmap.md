@@ -84,7 +84,10 @@ This leads to some fun consequences:
 But why?
 
 We already have an event based system in place for doing things after publishing. (Hello repopusher! we will get to you in more depth in a bit)
-Maybe we can just hook up the whole "scan this subdirectory and do the initial DB entries" as kind of a repopusher style job.
+Maybe we can just hook up the whole "scan this subdirectory and do the initial DB entries" as kind of a repopusher 
+style job.
+
+We can also try to reuse the repodata files. they already contain the file list and checksums.
 
 ### Push it baby Push it
 
@@ -170,5 +173,6 @@ MirrorBrainStripPrefix /updates
 
 When querying the database and redirecting we would need to prepend the prefix again.
 
+## Improve "other countries" handling
 
 [1]: https://powa.readthedocs.io/en/latest/components/hypopg.html#hypopg-doc
