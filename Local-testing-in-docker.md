@@ -3,9 +3,10 @@ These docker tests require --privileged flag (to start services within container
 
 ### Prerequisites:
 1. To acknowledge danger of starting docker containers with `--privileged` flag - the test require PRIVILEGED_TESTS environment variable to be set in the environment. (See warning above).
-2. `docker info` doesn't require sudo (https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
+2. Command `docker info` can be executed as current user (doesn't require sudo). (See https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
 3. To simplify workflow on the host - the tests rely on osht.sh script, which provides TAP (Test Anything Protocol) functionality in bash. It is used to make sure that all required steps for tests are properly completed.
-E.g. just `git clone https://github.com/coryb/osht ~/osht` or use any preferred location
+E.g. just `git clone https://github.com/coryb/osht ~/osht` or use any preferred location and then set environment variable `OSHT_LOCATION=~/osht/osht.sh`
+
 4. The tests are scripts which rely on relative path in shebang (a comment in first line of the script) to setup container properly. So they must be started with `t/docker` directory as current
 
 ### Running individual test
@@ -13,7 +14,7 @@ E.g. just `git clone https://github.com/coryb/osht ~/osht` or use any preferred 
 git clone git clone https://github.com/coryb/osht
 git clone https://github.com/openSUSE/mirrorbrain
 cd mirrorbrain/t/docker
-PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../../../osht ./01-smoke.sh
+PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../../../osht/osht.sh ./01-smoke.sh
 ```
 
 ### Running all tests
@@ -21,7 +22,7 @@ PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../../../osht ./01-smoke.sh
 git clone git clone https://github.com/coryb/osht
 git clone https://github.com/openSUSE/mirrorbrain
 cd mirrorbrain
-PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../osht make test_docker
+PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../osht/osht.sh make test_docker
 ```
 
 ### Notes: 
