@@ -3,12 +3,12 @@
 
 Currently very limited testing added, run with:
 `make test_mb`
-* [Local testing in docker](https://github.com/openSUSE/mirrorbrain/wiki/Local-testing-in-docker):
+* [Local testing with docker](https://github.com/openSUSE/mirrorbrain/wiki/Local-testing-with-docker):
 
 Advanced testing scenarios for configuring and starting apache and postgres service and basic mirrorbrain fullstack workfows. Uses --privileged flag for starting containers.
 * Local environs test
 
-Advanced testing scenarios for configuring and starting apache, postgres and rsync services and basic fullstack mirrorbrain workflows. The script can be executed in docker or services can be started on local machine as well (doesn't need root access).
+Advanced testing scenarios for configuring and starting apache, postgres and rsync services and basic fullstack mirrorbrain workflows. The script can be executed in [docker](https://github.com/openSUSE/mirrorbrain/wiki/Local-testing-with-environs-in-docker) or services can be started on [local machine](https://github.com/openSUSE/mirrorbrain/wiki/Local-testing-with-environs-on-local-machine) as well (doesn't need root access).
 
 ### Common prerequisites for running docker tests and environs tests in docker:
 1. Command `docker info` can be executed as current user (doesn't require sudo). (See https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user).
