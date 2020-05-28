@@ -28,7 +28,9 @@ PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../osht/osht.sh make test_docker
 ### Notes: 
 1. The docker container have mirrorbrain's source directory mapped. This way it will use all local recent changes. One may need to delete local `build` and `install` folders, so they don't interfere with container. (TODO: use custom `build` and `install` directory within container).
 2. As an example of setup of docker testing environment one can as well use CI script:
+https://github.com/openSUSE/mirrorbrain/blob/opensuse/.circleci/config.yml#L24
 3. As an example of typical tests logs one can use CI environment:
+https://app.circleci.com/pipelines/github/openSUSE/mirrorbrain
 4. It is possible to 'Rerun Test with SSH' in CircleCI, then connect to actual testing CI environment for troubleshooting.
 5. The docker container is automatically removed on test completion. If troubleshooting is required - set environment variable `PAUSE_ON_FAILURE=1`, so container removal will be postponed:
 
