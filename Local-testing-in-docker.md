@@ -9,7 +9,7 @@ https://github.com/openSUSE/mirrorbrain/wiki/Local-testing-overview#common-prere
 
 ### Running individual test
 ```
-git clone git clone https://github.com/coryb/osht
+git clone https://github.com/coryb/osht
 git clone https://github.com/openSUSE/mirrorbrain
 cd mirrorbrain/t/docker
 PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../../../osht/osht.sh ./01-smoke.sh
@@ -17,7 +17,7 @@ PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../../../osht/osht.sh ./01-smoke.sh
 
 ### Running all tests
 ```
-git clone git clone https://github.com/coryb/osht
+git clone https://github.com/coryb/osht
 git clone https://github.com/openSUSE/mirrorbrain
 cd mirrorbrain
 PRIVILEGED_TESTS=1 OSHT_LOCATION=$(pwd)/../osht/osht.sh make test_docker
