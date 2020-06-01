@@ -1,6 +1,8 @@
 Prerequisites:
 You need to have mirrorbrain development environment set up:
-https://mirrorbrain.org/docs/installation/source/
+https://mirrorbrain.org/docs/installation/source/ .
+Alternatively, use installation script, with which environs sets up docker container:
+https://github.com/andrii-suse/environs/blob/master/.product/mb/branch/.install_dependencies.sh
 
 The environs test scripts have shebang, which sets up docker container, so the commands will be executed inside docker container. But it is possible to execute the same commands directly with environs framework, e.g. commands below should give an inspiration:
 
