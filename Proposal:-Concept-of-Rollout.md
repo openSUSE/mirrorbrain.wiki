@@ -25,6 +25,7 @@ CREATE TABLE "server_rollout" (
 - Don't enumerate each file from rollout for each mirror. Instead - in case when all files from rollout are on some mirror - just insert new record to server_rollout table.
 - Don't do scan on mirror after successful rsync-ing new logical group of files. Instead - just insert new record to server_rollout table.
 - Concept of rollout is fully optional - all old functionality will not be affected unless rollouts are in use.
+- The concept can be combined into [new schema](https://github.com/openSUSE/mirrorbrain/wiki/New-SQL-schema) as well.
 #### Disadvantages:
 - When files are partially deleted from rollout on main server - they must be deleted from database as well, otherwise scanners may be eventually confused and report that rollout is not fully present on mirror.
 - It is needed to make sure that changes in mod_mirrorbrain don't affect performance.
