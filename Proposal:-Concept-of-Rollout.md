@@ -11,8 +11,8 @@ CREATE TABLE "rollout" (
 );
 
 CREATE TABLE "rollout_filearr" (
-    "rollout_id" serial NOT NULL,
-    "filearr_id" int UNIQUE NOT NULL
+    "rollout_id" integer NOT NULL,
+    "filearr_id" integer NOT NULL
 );
 
 CREATE TABLE "server_rollout" (
