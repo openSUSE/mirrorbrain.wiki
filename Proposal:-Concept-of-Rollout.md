@@ -33,7 +33,7 @@ CREATE TABLE "server_rollout" (
 - Add --rollout option to `mb makehashes` command, so it will mark all new files added during scan as new logical group (i.e. insert into rollout and rollout_filearr) and print out id of created record.
 - Teach scanners to check whether mirror has all files from corresponding rollouts and represent that in filearr and
   server_rollout tables correspondingly.
-- Use UNION query in mod_mirrorbrain: in addition to current query which selects servers which present in filearr.mirrors, we need to join all servers which have rollout with the same file (if any).
+- Use UNION query in mod_mirrorbrain: in addition to current query which selects servers which present in filearr.mirrors, it is needed to union all servers which have rollout with the same file (if any).
 - Add new command `mb add_rollout <mirrorId> <rolloutId>`, so it is possible to mark that mirror has particular logical group of files after successful syncing that group of files
 
 #### Operational changes required to get benefits of new concept:
