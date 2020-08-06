@@ -43,6 +43,7 @@ If we encounter a symlink that points outside of the basedir, we stop and treat 
 This would still need careful considerations as realpath is actually doing a lot more than just resolving symlinks. To quote the man page:
 
 "realpath() expands all symbolic links and resolves references to /./, /../ and extra '/' characters in the null-terminated string named by path to produce a canonicalized absolute pathname.  The resulting pathname is stored as a null-terminated string, up to a maximum of PATH_MAX bytes, in the buffer pointed to by resolved_path.  The resulting path will have no symbolic link, /./ or /../ components. If resolved_path is specified as NULL, then realpath() uses malloc(3) to allocate a buffer of up to PATH_MAX bytes to hold the resolved pathname, and returns a pointer to this buffer.  The caller should deallocate this  buffer using free(3)."
+[ap_normalize_path](https://ci.apache.org/projects/httpd/trunk/doxygen/group__APACHE__CORE__DAEMON.html#ga6f33b1c7b0ff6af75b308172603adc9d) might help us with the path cleanup: 
 
 Last but not least this approach does not align nicely with a mirrorbrain without FS access.
 
